@@ -1,0 +1,6 @@
+numpy
+scipy
+streamlit
+plotly
+scikit-image
+pillow
